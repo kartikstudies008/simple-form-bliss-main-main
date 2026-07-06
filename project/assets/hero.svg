@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" fill="none">
+  <!-- Background circle -->
+  <circle cx="250" cy="200" r="160" fill="#eff6ff"/>
+
+  <!-- Envelope back -->
+  <rect x="120" y="160" width="260" height="160" rx="16" fill="#3b82f6"/>
+
+  <!-- Envelope flap -->
+  <path d="M120 176 L250 260 L380 176" stroke="#1d4ed8" stroke-width="4" fill="#60a5fa"/>
+
+  <!-- Envelope front -->
+  <rect x="120" y="200" width="260" height="120" rx="12" fill="#2563eb"/>
+
+  <!-- Paper message -->
+  <rect x="160" y="110" width="180" height="140" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Message lines -->
+  <line x1="185" y1="150" x2="315" y2="150" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+  <line x1="185" y1="180" x2="300" y2="180" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+  <line x1="185" y1="210" x2="270" y2="210" stroke="#cbd5e1" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Decorative sparkles -->
+  <circle cx="90" cy="140" r="10" fill="#93c5fd"/>
+  <circle cx="410" cy="120" r="8" fill="#93c5fd"/>
+  <circle cx="420" cy="280" r="12" fill="#bfdbfe"/>
+  <circle cx="80" cy="290" r="8" fill="#bfdbfe"/>
+</svg>
